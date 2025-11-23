@@ -135,9 +135,9 @@ const App: React.FC = () => {
         );
       case 9:
         return (
-            <div className="w-11/12 md:w-1/2 max-w-lg bg-white p-8 rounded-2xl shadow-2xl text-center flex flex-col justify-center items-center">
+            <div className="w-11/12 mt-16 md:w-1/2 max-w-lg bg-white p-8 rounded-2xl shadow-2xl text-center flex flex-col justify-center items-center">
                 <h2 className="text-3xl font-bold text-pink-500 mb-4">Dear Madam Ji,</h2>
-                <p className="text-gray-600">Happy Birthday Backend Engineer! A little bit older and a lot more fabulous!! May your logs stay clean, your builds stay green, and your coffee always be strong. I hope your special day and a coming year will be bright and beautiful just like you!</p>
+                <p className="text-gray-600">Happy Birthday Backend Engineer! A little bit older and a lot more fabulous!! May your logs stay clean, your builds stay green, and your coffee always be strong. I hope your special day will be bright and beautiful just like You! ❤️ 🥳 ✨</p>
             </div>
         )
       default:
@@ -152,14 +152,14 @@ const App: React.FC = () => {
       {showBanner && (
         <div className="absolute top-18 md:top-32 text-4xl md:text-6xl font-bold text-center text-pink-500">
           {/* HAPPY BIRTHDAY! */}
-          <img src='./image.png' />
+          <img src='/image.png' />
 
         </div>
       )}
 
       {showCake && step < 9 && (
         <div className="absolute bottom-1/4 mb-10 z-10 w-48 h-48 md:w-64 md:h-64">
-          <img src='./hbd.png' />
+          <img src='/hbd.png' />
         </div>
       )}
       
