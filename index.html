@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A Special Wish For You!</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @keyframes float {
+        0% { transform: translateY(0); opacity: 1; }
+        100% { transform: translateY(-100vh); opacity: 0; }
+      }
+      @keyframes fly {
+        0% { transform: translateY(100vh); opacity: 1; }
+        100% { transform: translateY(-100vh); opacity: 0; }
+      }
+      @keyframes flow-up {
+        0% { transform: translateY(0vh) rotate(0deg); opacity: 1; }
+        100% { transform: translateY(-110vh) rotate(720deg); opacity: 0; }
+      }
+      @keyframes blast {
+        0% {
+          transform: translate(-50%, -50%) scale(1);
+          opacity: 1;
+        }
+        100% {
+          transform: translate(calc(var(--tx) - 50%), calc(var(--ty) - 50%)) scale(0);
+          opacity: 0;
+        }
+      }
+      .animate-float {
+        animation: float linear infinite;
+      }
+      .animate-fly {
+        animation: fly linear forwards;
+      }
+      .animate-flow-up {
+        animation: flow-up linear infinite;
+      }
+      .animate-blast {
+        animation: blast 1.2s cubic-bezier(0.1, 0.8, 0.7, 1.0) forwards;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
